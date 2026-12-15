@@ -1,0 +1,56 @@
+name: BiedronkaV2
+version: 1.0
+main: pl.biedronka.BiedronkaPlugin
+api-version: '26.2'
+description: Biedronka v2 - sklep, rangi, prace, struktury, admin panel
+commands:
+  adminpanel:
+    description: Admin panel (tylko ranga OP)
+  ranga:
+    description: Nadaje range
+    usage: /ranga <gracz> <op|technik|sigma|gracz|hacker>
+  tag:
+    description: Ukrywa/pokazuje tag rangi
+    usage: /tag <gracz> <ukryj|pokaz>
+  nick:
+    description: Zmienia nick
+    usage: /nick <gracz> <nick|reset>
+  sklep:
+    description: Sklep Biedronka v2
+    aliases: [biedronka]
+  praca:
+    description: Wybierz prace
+  kasa:
+    description: Pokazuje saldo
+    aliases: [saldo]
+  przelew:
+    description: Przelew do gracza
+  dajkase:
+    description: Daje kase graczowi
+  hack:
+    description: Hacker Client (cheaty)
+  struktura:
+    description: Buduje strukture
+    usage: /struktura <pomnik|biedronka|wieza>
+  heal:
+    description: Leczy
+  feed:
+    description: Karmi
+  fly:
+    description: Lot
+  god:
+    description: Niesmiertelnosc
+  vanish:
+    description: Niewidzialnosc
+  invsee:
+    description: Podglad ekwipunku
+  mute:
+    description: Wycisza gracza
+  unmute:
+    description: Odcisza gracza
+  bc:
+    description: Ogloszenie na czacie
+  speed:
+    description: Szybkosc chodzenia 0-10
+  clearinv:
+    description: Czysci ekwipunek
